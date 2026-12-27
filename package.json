@@ -1,0 +1,11 @@
+{
+  "name": "supportflow-ai",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "test": "npm --prefix backend test && python -m pytest -q ai-service",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:ai": "python -m uvicorn ai-service.main:app --host 0.0.0.0 --port 8001"
+  }
+}
